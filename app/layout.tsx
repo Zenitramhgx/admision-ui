@@ -42,7 +42,7 @@ export default function RootLayout({
       <body style={{ margin: 0 }}>
         <AppRouterCacheProvider>
           <Navbar />
-          <div style={{ paddingTop: "80px" }}>
+          <div style={{ paddingTop: "80px", paddingRight: "250px" }}>
             <Sidebar>{children}</Sidebar>
             <RightPanel />
           </div>
